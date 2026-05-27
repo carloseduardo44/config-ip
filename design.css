@@ -1,0 +1,271 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#020617;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* =========================
+   FUNDO
+========================= */
+
+body::before{
+    content:"";
+    position:fixed;
+    width:700px;
+    height:700px;
+    background:#2563eb;
+    filter:blur(180px);
+    opacity:0.12;
+    top:-200px;
+    left:-200px;
+    z-index:-1;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:#06b6d4;
+    filter:blur(180px);
+    opacity:0.10;
+    bottom:-250px;
+    right:-200px;
+    z-index:-1;
+}
+
+/* =========================
+   HERO
+========================= */
+
+header{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero{
+    animation:fadeUp 1s ease;
+}
+
+.hero h1{
+    font-size:5rem;
+    margin-bottom:20px;
+    color:#38bdf8;
+    text-shadow:0 0 25px rgba(56,189,248,0.7);
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.2rem;
+    line-height:1.8;
+    opacity:0.9;
+}
+
+/* =========================
+   BOTÃO
+========================= */
+
+.btn{
+    margin-top:35px;
+    padding:16px 40px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    color:white;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 10px 25px rgba(37,99,235,0.4);
+}
+
+.btn:hover{
+    transform:translateY(-5px) scale(1.05);
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section{
+    padding:100px 10%;
+}
+
+section h1{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:60px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:25px;
+    padding:35px;
+    backdrop-filter:blur(10px);
+    transition:0.4s;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.4);
+}
+
+.card img{
+    width:90px;
+    margin-bottom:20px;
+    transition:0.4s;
+}
+
+.card:hover img{
+    transform:scale(1.1) rotate(5deg);
+}
+
+.card h2{
+    font-size:2rem;
+    margin-bottom:25px;
+}
+
+.card p{
+    margin-top:20px;
+    line-height:1.8;
+    opacity:0.9;
+}
+
+/* =========================
+   CORES
+========================= */
+
+.linux{
+    border-color:#f59e0b;
+}
+
+.windows{
+    border-color:#3b82f6;
+}
+
+.mac{
+    border-color:#9ca3af;
+}
+
+/* =========================
+   COMANDOS
+========================= */
+
+.cmd{
+    background:#0f172a;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:15px;
+    text-align:left;
+    overflow:auto;
+}
+
+code{
+    color:#38bdf8;
+    font-size:0.95rem;
+}
+
+/* =========================
+   COMPARAÇÃO
+========================= */
+
+.comparison{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.compare-box{
+    background:rgba(255,255,255,0.05);
+    padding:25px 35px;
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.4s;
+}
+
+.compare-box:hover{
+    transform:scale(1.05);
+    border-color:#38bdf8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    margin-top:60px;
+    padding:30px;
+    text-align:center;
+    background:#0f172a;
+    border-top:1px solid rgba(255,255,255,0.08);
+    color:#94a3b8;
+}
+
+/* =========================
+   ANIMAÇÕES
+========================= */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    section h1{
+        font-size:2rem;
+    }
+
+}

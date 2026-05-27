@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Configuração em Sistemas Operacionais</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="hero">
+
+        <h1>Configuração em Sistemas</h1>
+
+        <p>
+            Cada sistema operacional possui comandos diferentes para
+            configuração de IP, gateway e informações de rede.
+        </p>
+
+        <button class="btn" onclick="mostrarInfo()">
+            Explorar Sistemas
+        </button>
+
+    </div>
+
+</header>
+
+<section>
+
+    <h1>Sistemas Operacionais</h1>
+
+    <div class="cards">
+
+        <!-- LINUX -->
+
+        <div class="card linux">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/518/518713.png" alt="Linux">
+
+            <h2>Linux</h2>
+
+            <div class="cmd">
+                <code>ip addr show</code>
+            </div>
+
+            <div class="cmd">
+                <code>ip route add default via 192.168.1.1</code>
+            </div>
+
+            <p>
+                Utiliza comandos avançados no terminal para gerenciamento
+                completo de rede.
+            </p>
+
+        </div>
+
+        <!-- WINDOWS -->
+
+        <div class="card windows">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732225.png" alt="Windows">
+
+            <h2>Windows</h2>
+
+            <div class="cmd">
+                <code>ipconfig /all</code>
+            </div>
+
+            <div class="cmd">
+                <code>Set-NetIPAddress -IPAddress 192.168.1.100</code>
+            </div>
+
+            <p>
+                Configuração via CMD e PowerShell com ferramentas gráficas.
+            </p>
+
+        </div>
+
+        <!-- MAC -->
+
+        <div class="card mac">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/0/747.png" alt="MacOS">
+
+            <h2>MacOS</h2>
+
+            <div class="cmd">
+                <code>ifconfig en0</code>
+            </div>
+
+            <div class="cmd">
+                <code>networksetup -getinfo Wi-Fi</code>
+            </div>
+
+            <p>
+                Sistema baseado em Unix com comandos simples e integração Apple.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h1>Comparação Rápida</h1>
+
+    <div class="comparison">
+
+        <div class="compare-box">
+            🐧 Linux = Terminal Avançado
+        </div>
+
+        <div class="compare-box">
+            🪟 Windows = Interface + PowerShell
+        </div>
+
+        <div class="compare-box">
+            🍎 MacOS = Unix + Interface Apple
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    Projeto Educacional • Redes • Sistemas Operacionais
+</footer>
+
+<script>
+
+function mostrarInfo(){
+    alert("Cada sistema operacional possui métodos diferentes para configurar redes.");
+}
+
+</script>
+
+</body>
+</html>
